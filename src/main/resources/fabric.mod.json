@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "killeffect",
+  "version": "${version}",
+  "name": "Kill Effect",
+  "description": "Freeze, burn and bubble kill effects",
+  "environment": "client",
+  "entrypoints": { "client": ["com.killeffect.KillEffectClient"] },
+  "mixins": ["killeffect.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
